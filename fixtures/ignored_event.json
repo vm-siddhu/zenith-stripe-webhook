@@ -1,0 +1,22 @@
+{
+  "id": "evt_zenith_003",
+  "object": "event",
+  "created": 1796461200,
+  "livemode": false,
+  "type": "checkout.session.expired",
+  "data": {
+    "object": {
+      "id": "cs_test_zenith_003",
+      "object": "checkout.session",
+      "amount_total": 4900,
+      "currency": "usd",
+      "payment_status": "unpaid",
+      "customer_details": {
+        "email": "billing@example.com"
+      },
+      "metadata": {
+        "plan": "starter_monthly"
+      }
+    }
+  }
+}
